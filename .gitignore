@@ -1,1 +1,7 @@
+arn txt
+role.json
+.terraform/
+*.tfstate*
+*.tfvars
+lambda.zip
 arn .txt
