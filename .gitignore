@@ -1,5 +1,4 @@
 arn txt
-role.json
 .terraform/
 *.tfstate*
 *.tfvars
